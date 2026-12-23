@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T01:14:36.664225+00:00",
+  "actualizado": "2026-12-23T07:19:59.665481+00:00",
   "fuente": "NOAA Aviation Weather Center",
   "metars": {
     "SUDU": {
@@ -39,18 +39,18 @@
     },
     "SUMU": {
       "icaoId": "SUMU",
-      "receiptTime": "2026-12-23T01:00:19.252Z",
-      "obsTime": 1797987600,
-      "reportTime": "2026-12-23T01:00:00.000Z",
-      "temp": 26,
+      "receiptTime": "2026-12-23T07:00:17.073Z",
+      "obsTime": 1798009200,
+      "reportTime": "2026-12-23T07:00:00.000Z",
+      "temp": 24,
       "dewp": 22,
-      "wdir": 110,
-      "wspd": 6,
+      "wdir": 350,
+      "wspd": 12,
       "visib": "6+",
-      "altim": 1006,
+      "altim": 1002,
       "qcField": 16,
       "metarType": "METAR",
-      "rawOb": "METAR SUMU 230100Z 11006KT 9999 FEW040 BKN053 26/22 Q1006 NOSIG",
+      "rawOb": "METAR SUMU 230700Z 35012KT 9999 FEW043 BKN133 24/22 Q1002 NOSIG",
       "lat": -34.838,
       "lon": -56.031,
       "elev": 32,
@@ -59,63 +59,77 @@
       "clouds": [
         {
           "cover": "FEW",
-          "base": 4000
+          "base": 4300
         },
         {
           "cover": "BKN",
-          "base": 5300
+          "base": 13300
         }
       ],
       "fltCat": "VFR"
     },
     "SULS": {
       "icaoId": "SULS",
-      "receiptTime": "2026-12-23T00:55:06.481Z",
-      "obsTime": 1797987600,
-      "reportTime": "2026-12-23T01:00:00.000Z",
-      "temp": 26,
-      "dewp": 21,
-      "wdir": 100,
-      "wspd": 4,
+      "receiptTime": "2026-12-23T07:02:18.529Z",
+      "obsTime": 1798009200,
+      "reportTime": "2026-12-23T07:00:00.000Z",
+      "temp": 25,
+      "dewp": 24,
+      "wdir": 40,
+      "wspd": 5,
       "visib": "6+",
-      "altim": 1005,
+      "altim": 1003,
       "qcField": 0,
+      "wxString": "-RA",
       "metarType": "METAR",
-      "rawOb": "METAR SULS 230100Z 10004KT CAVOK 26/21 Q1005",
+      "rawOb": "METAR SULS 230700Z 04005KT 350V080 9999 -RA SCT015 SCT070 BKN200 25/24 Q1003",
       "lat": -34.855,
       "lon": -55.094,
       "elev": 22,
       "name": "Maldonado Intl, MA, UY",
-      "cover": "CAVOK",
-      "clouds": [],
+      "cover": "BKN",
+      "clouds": [
+        {
+          "cover": "SCT",
+          "base": 1500
+        },
+        {
+          "cover": "SCT",
+          "base": 7000
+        },
+        {
+          "cover": "BKN",
+          "base": 20000
+        }
+      ],
       "fltCat": "VFR"
     },
     "SURV": {
       "icaoId": "SURV",
-      "receiptTime": "2026-12-23T01:00:59.172Z",
-      "obsTime": 1797987600,
-      "reportTime": "2026-12-23T01:00:00.000Z",
-      "temp": 23,
-      "dewp": 21,
-      "wdir": 70,
-      "wspd": 5,
+      "receiptTime": "2026-12-23T06:57:16.981Z",
+      "obsTime": 1798009200,
+      "reportTime": "2026-12-23T07:00:00.000Z",
+      "temp": 21,
+      "dewp": 20,
+      "wdir": 220,
+      "wspd": 6,
       "visib": "6+",
-      "altim": 1008,
+      "altim": 1010,
       "qcField": 0,
       "metarType": "METAR",
-      "rawOb": "METAR SURV 230100Z 07005KT 9999 SCT023 OVC070 23/21 Q1008",
+      "rawOb": "METAR SURV 230700Z 22006KT 9999 FEW020 BKN070 21/20 Q1010",
       "lat": -30.97,
       "lon": -55.474,
       "elev": 201,
       "name": "Rivera Intl, RV, UY",
-      "cover": "OVC",
+      "cover": "BKN",
       "clouds": [
         {
-          "cover": "SCT",
-          "base": 2300
+          "cover": "FEW",
+          "base": 2000
         },
         {
-          "cover": "OVC",
+          "cover": "BKN",
           "base": 7000
         }
       ],
@@ -159,12 +173,12 @@
     },
     "SUPU": {
       "icaoId": "SUPU",
-      "receiptTime": "2026-12-23T01:06:09.632Z",
-      "obsTime": 1797987600,
-      "reportTime": "2026-12-23T01:00:00.000Z",
+      "receiptTime": "2026-12-23T05:06:09.967Z",
+      "obsTime": 1798002000,
+      "reportTime": "2026-12-23T05:00:00.000Z",
       "qcField": 2,
       "metarType": "METAR",
-      "rawOb": "METAR SUPU 230100Z AUTO /////KT //// ////// ///// Q////",
+      "rawOb": "METAR SUPU 230500Z AUTO /////KT //// ////// ///// Q////",
       "lat": -32.362,
       "lon": -58.067,
       "elev": 23,
@@ -172,27 +186,36 @@
     },
     "SUMO": {
       "icaoId": "SUMO",
-      "receiptTime": "2026-12-23T01:00:22.303Z",
-      "obsTime": 1797987600,
-      "reportTime": "2026-12-23T01:00:00.000Z",
+      "receiptTime": "2026-12-23T07:00:27.785Z",
+      "obsTime": 1798009200,
+      "reportTime": "2026-12-23T07:00:00.000Z",
       "temp": 24,
       "dewp": 21,
-      "wdir": 300,
-      "wspd": 5,
+      "wdir": 260,
+      "wspd": 11,
       "visib": "6+",
-      "altim": 1007,
+      "altim": 1009,
       "qcField": 2,
+      "wxString": "DZ -DZ",
       "metarType": "METAR",
-      "rawOb": "METAR SUMO 230100Z AUTO 30005KT 9999 SCT220/// 24/21 Q1007",
+      "rawOb": "METAR SUMO 230700Z AUTO 26011KT 9999 DZ -DZ FEW069/// BKN130/// OVC160/// 24/21 Q1009",
       "lat": -32.34,
       "lon": -54.224,
       "elev": 113,
       "name": "Melo/Cerro Largo Arpt, CL, UY",
-      "cover": "SCT",
+      "cover": "OVC",
       "clouds": [
         {
-          "cover": "SCT",
-          "base": 22000
+          "cover": "FEW",
+          "base": 6900
+        },
+        {
+          "cover": "BKN",
+          "base": 13000
+        },
+        {
+          "cover": "OVC",
+          "base": 16000
         }
       ],
       "fltCat": "VFR"
@@ -226,18 +249,18 @@
     },
     "SUCM": {
       "icaoId": "SUCM",
-      "receiptTime": "2026-12-23T01:00:22.640Z",
-      "obsTime": 1797987600,
-      "reportTime": "2026-12-23T01:00:00.000Z",
-      "temp": 26,
+      "receiptTime": "2026-12-23T07:00:28.363Z",
+      "obsTime": 1798009200,
+      "reportTime": "2026-12-23T07:00:00.000Z",
+      "temp": 23,
       "dewp": 22,
-      "wdir": 340,
-      "wspd": 9,
+      "wdir": 350,
+      "wspd": 15,
       "visib": "6+",
-      "altim": 1004,
+      "altim": 1000,
       "qcField": 2,
       "metarType": "METAR",
-      "rawOb": "METAR SUCM 230100Z AUTO 34009KT 9999 FEW049/// 26/22 Q1004",
+      "rawOb": "METAR SUCM 230700Z AUTO 35015KT 9999 FEW008/// 23/22 Q1000",
       "lat": -33.9661,
       "lon": -58.3253,
       "elev": 13,
@@ -246,7 +269,7 @@
       "clouds": [
         {
           "cover": "FEW",
-          "base": 4900
+          "base": 800
         }
       ],
       "fltCat": "VFR"
