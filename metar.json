@@ -1,53 +1,54 @@
 {
-  "actualizado": "2026-12-30T06:52:14.239314+00:00",
+  "actualizado": "2026-12-30T14:58:49.677112+00:00",
   "fuente": "NOAA Aviation Weather Center",
   "metars": {
     "SUDU": {
       "icaoId": "SUDU",
-      "receiptTime": "2026-12-29T20:58:37.197Z",
-      "obsTime": 1798578000,
-      "reportTime": "2026-12-29T21:00:00.000Z",
-      "temp": 29,
-      "dewp": 22,
-      "wdir": 20,
+      "receiptTime": "2026-12-30T14:53:55.215Z",
+      "obsTime": 1798642800,
+      "reportTime": "2026-12-30T15:00:00.000Z",
+      "temp": 20,
+      "dewp": 19,
+      "wdir": 140,
       "wspd": 8,
-      "visib": "6+",
-      "altim": 1005,
+      "visib": 3.11,
+      "altim": 1004,
       "qcField": 0,
+      "wxString": "RA BR",
       "metarType": "METAR",
-      "rawOb": "METAR SUDU 292100Z 02008KT 9999 BKN026 BKN200 29/22 Q1005",
+      "rawOb": "METAR SUDU 301500Z 14008KT 5000 RA BR BKN007 OVC070 20/19 Q1004",
       "lat": -33.359,
       "lon": -56.499,
       "elev": 91,
       "name": "Durazno/Santa Bernadina Arpt, DU, UY",
-      "cover": "BKN",
+      "cover": "OVC",
       "clouds": [
         {
           "cover": "BKN",
-          "base": 2600
+          "base": 700
         },
         {
-          "cover": "BKN",
-          "base": 20000
+          "cover": "OVC",
+          "base": 7000
         }
       ],
-      "fltCat": "MVFR"
+      "fltCat": "IFR"
     },
     "SUMU": {
       "icaoId": "SUMU",
-      "receiptTime": "2026-12-30T06:00:14.182Z",
-      "obsTime": 1798610400,
-      "reportTime": "2026-12-30T06:00:00.000Z",
-      "temp": 23,
-      "dewp": 21,
-      "wdir": 70,
-      "wspd": 8,
+      "receiptTime": "2026-12-30T14:19:04.878Z",
+      "obsTime": 1798640160,
+      "reportTime": "2026-12-30T14:16:00.000Z",
+      "temp": 21,
+      "dewp": 20,
+      "wdir": 90,
+      "wspd": 14,
       "visib": "6+",
-      "altim": 1003,
-      "qcField": 16,
-      "wxString": "VCTS",
-      "metarType": "METAR",
-      "rawOb": "METAR SUMU 300600Z 07008KT 9999 VCTS FEW050CB SCT080 OVC200 23/21 Q1003 NOSIG",
+      "altim": 1004,
+      "qcField": 0,
+      "wxString": "-RA",
+      "metarType": "SPECI",
+      "rawOb": "SPECI SUMU 301416Z 09014KT 9999 -RA FEW008 SCT014 OVC100 21/20 Q1004 TEMPO 16020G35KT",
       "lat": -34.838,
       "lon": -56.031,
       "elev": 32,
@@ -56,33 +57,34 @@
       "clouds": [
         {
           "cover": "FEW",
-          "base": 5000
+          "base": 800
         },
         {
           "cover": "SCT",
-          "base": 8000
+          "base": 1400
         },
         {
           "cover": "OVC",
-          "base": 20000
+          "base": 10000
         }
       ],
       "fltCat": "VFR"
     },
     "SULS": {
       "icaoId": "SULS",
-      "receiptTime": "2026-12-30T06:46:05.175Z",
-      "obsTime": 1798613100,
-      "reportTime": "2026-12-30T06:45:00.000Z",
-      "temp": 23,
-      "dewp": 23,
-      "wdir": "VRB",
-      "wspd": 2,
-      "visib": "6+",
-      "altim": 1001,
+      "receiptTime": "2026-12-30T14:58:43.279Z",
+      "obsTime": 1798642800,
+      "reportTime": "2026-12-30T15:00:00.000Z",
+      "temp": 21,
+      "dewp": 20,
+      "wdir": 160,
+      "wspd": 5,
+      "visib": 2.49,
+      "altim": 1005,
       "qcField": 0,
-      "metarType": "SPECI",
-      "rawOb": "SPECI SULS 300645Z VRB02KT 9999 FEW009 BKN070 OVC200 23/23 Q1001",
+      "wxString": "RA",
+      "metarType": "METAR",
+      "rawOb": "METAR SULS 301500Z 16005KT 4000 RA BKN008 BKN012 OVC070 21/20 Q1005",
       "lat": -34.855,
       "lon": -55.094,
       "elev": 22,
@@ -90,196 +92,214 @@
       "cover": "OVC",
       "clouds": [
         {
-          "cover": "FEW",
-          "base": 900
-        },
-        {
           "cover": "BKN",
-          "base": 7000
+          "base": 800
         },
-        {
-          "cover": "OVC",
-          "base": 20000
-        }
-      ],
-      "fltCat": "VFR"
-    },
-    "SURV": {
-      "icaoId": "SURV",
-      "receiptTime": "2026-12-30T05:57:31.036Z",
-      "obsTime": 1798610400,
-      "reportTime": "2026-12-30T06:00:00.000Z",
-      "temp": 22,
-      "dewp": 21,
-      "wdir": 70,
-      "wspd": 7,
-      "visib": "6+",
-      "altim": 1005,
-      "qcField": 0,
-      "metarType": "METAR",
-      "rawOb": "METAR SURV 300600Z 07007KT 9999 FEW010 SCT070 22/21 Q1005",
-      "lat": -30.97,
-      "lon": -55.474,
-      "elev": 201,
-      "name": "Rivera Intl, RV, UY",
-      "cover": "SCT",
-      "clouds": [
-        {
-          "cover": "FEW",
-          "base": 1000
-        },
-        {
-          "cover": "SCT",
-          "base": 7000
-        }
-      ],
-      "fltCat": "VFR"
-    },
-    "SUSO": {
-      "icaoId": "SUSO",
-      "receiptTime": "2026-12-29T21:51:54.984Z",
-      "obsTime": 1798581600,
-      "reportTime": "2026-12-29T22:00:00.000Z",
-      "temp": 27,
-      "dewp": 24,
-      "wdir": 50,
-      "wspd": 5,
-      "visib": "6+",
-      "altim": 1005,
-      "qcField": 0,
-      "metarType": "METAR",
-      "rawOb": "METAR SUSO 292200Z 05005KT 9999 BKN012 BKN083 BKN200 27/24 Q1005",
-      "lat": -31.438,
-      "lon": -57.982,
-      "elev": 37,
-      "name": "Salto Arpt, SL, UY",
-      "cover": "BKN",
-      "clouds": [
         {
           "cover": "BKN",
           "base": 1200
         },
         {
-          "cover": "BKN",
-          "base": 8300
+          "cover": "OVC",
+          "base": 7000
+        }
+      ],
+      "fltCat": "IFR"
+    },
+    "SURV": {
+      "icaoId": "SURV",
+      "receiptTime": "2026-12-30T14:49:10.079Z",
+      "obsTime": 1798642800,
+      "reportTime": "2026-12-30T15:00:00.000Z",
+      "temp": 21,
+      "dewp": 20,
+      "wdir": 300,
+      "wspd": 10,
+      "visib": 0.19,
+      "altim": 1004,
+      "qcField": 0,
+      "wxString": "-TSRA FG",
+      "metarType": "METAR",
+      "rawOb": "METAR SURV 301500Z 30010KT 0300 -TSRA FG OVC004 //////CB 21/20 Q1004",
+      "lat": -30.97,
+      "lon": -55.474,
+      "elev": 201,
+      "name": "Rivera Intl, RV, UY",
+      "cover": "OVC",
+      "clouds": [
+        {
+          "cover": "OVC",
+          "base": 400
+        }
+      ],
+      "fltCat": "LIFR"
+    },
+    "SUSO": {
+      "icaoId": "SUSO",
+      "receiptTime": "2026-12-30T13:57:36.868Z",
+      "obsTime": 1798639200,
+      "reportTime": "2026-12-30T14:00:00.000Z",
+      "temp": 20,
+      "dewp": 19,
+      "wdir": 160,
+      "wspd": 8,
+      "visib": 4.35,
+      "altim": 1004,
+      "qcField": 0,
+      "wxString": "-RA",
+      "metarType": "METAR",
+      "rawOb": "METAR SUSO 301400Z 16008KT 7000 -RA SCT007 OVC070 20/19 Q1004",
+      "lat": -31.438,
+      "lon": -57.982,
+      "elev": 37,
+      "name": "Salto Arpt, SL, UY",
+      "cover": "OVC",
+      "clouds": [
+        {
+          "cover": "SCT",
+          "base": 700
         },
         {
-          "cover": "BKN",
-          "base": 20000
+          "cover": "OVC",
+          "base": 7000
         }
       ],
       "fltCat": "MVFR"
     },
     "SUPU": {
       "icaoId": "SUPU",
-      "receiptTime": "2026-12-30T06:00:17.758Z",
-      "obsTime": 1798610400,
-      "reportTime": "2026-12-30T06:00:00.000Z",
-      "temp": 24,
-      "dewp": 24,
-      "wdir": 40,
+      "receiptTime": "2026-12-30T14:00:18.604Z",
+      "obsTime": 1798639200,
+      "reportTime": "2026-12-30T14:00:00.000Z",
+      "temp": 21,
+      "dewp": 20,
+      "wdir": 110,
       "wspd": 7,
       "visib": "6+",
-      "altim": 1002,
+      "altim": 1004,
       "qcField": 2,
       "metarType": "METAR",
-      "rawOb": "METAR SUPU 300600Z AUTO 04007KT 9999 SCT072/// BKN100/// OVC140/// 24/24 Q1002",
+      "rawOb": "METAR SUPU 301400Z AUTO 11007KT 9999 FEW110/// SCT210/// 21/20 Q1004",
       "lat": -32.362,
       "lon": -58.067,
       "elev": 23,
       "name": "Paysandu Arpt, PA, UY",
-      "cover": "OVC",
+      "cover": "SCT",
       "clouds": [
         {
+          "cover": "FEW",
+          "base": 11000
+        },
+        {
           "cover": "SCT",
-          "base": 7200
-        },
-        {
-          "cover": "BKN",
-          "base": 10000
-        },
-        {
-          "cover": "OVC",
-          "base": 14000
+          "base": 21000
         }
       ],
       "fltCat": "VFR"
     },
     "SUMO": {
       "icaoId": "SUMO",
-      "receiptTime": "2026-12-30T06:00:27.667Z",
-      "obsTime": 1798610400,
-      "reportTime": "2026-12-30T06:00:00.000Z",
+      "receiptTime": "2026-12-30T14:00:23.573Z",
+      "obsTime": 1798639200,
+      "reportTime": "2026-12-30T14:00:00.000Z",
       "temp": 22,
-      "dewp": 20,
-      "wdir": 360,
-      "wspd": 6,
-      "visib": "6+",
-      "altim": 1005,
+      "dewp": 22,
+      "wdir": 250,
+      "wspd": 3,
+      "visib": 3.11,
+      "altim": 1003,
       "qcField": 2,
+      "wxString": "-RA",
       "metarType": "METAR",
-      "rawOb": "METAR SUMO 300600Z AUTO 36006KT 9999 OVC070/// 22/20 Q1005",
+      "rawOb": "METAR SUMO 301400Z AUTO 25003KT 180V340 5000 -RA FEW005/// SCT012/// BKN018/// 22/22 Q1003 RERA",
       "lat": -32.34,
       "lon": -54.224,
       "elev": 113,
       "name": "Melo/Cerro Largo Arpt, CL, UY",
-      "cover": "OVC",
+      "cover": "BKN",
       "clouds": [
         {
-          "cover": "OVC",
-          "base": 7000
+          "cover": "FEW",
+          "base": 500
+        },
+        {
+          "cover": "SCT",
+          "base": 1200
+        },
+        {
+          "cover": "BKN",
+          "base": 1800
         }
       ],
-      "fltCat": "VFR"
+      "fltCat": "MVFR"
     },
     "SUCA": {
       "icaoId": "SUCA",
-      "receiptTime": "2026-12-29T21:52:35.614Z",
-      "obsTime": 1798581600,
-      "reportTime": "2026-12-29T22:00:00.000Z",
-      "temp": 29,
-      "dewp": 20,
-      "wdir": 220,
-      "wspd": 3,
+      "receiptTime": "2026-12-30T14:54:59.708Z",
+      "obsTime": 1798642800,
+      "reportTime": "2026-12-30T15:00:00.000Z",
+      "temp": 20,
+      "dewp": 18,
+      "wdir": 190,
+      "wspd": 23,
+      "wgst": 33,
       "visib": "6+",
-      "altim": 1003,
+      "altim": 1006,
       "qcField": 0,
       "metarType": "METAR",
-      "rawOb": "METAR SUCA 292200Z 22003KT 160V260 CAVOK 29/20 Q1003",
+      "rawOb": "METAR SUCA 301500Z 19023G33KT 9999 SCT008 OVC013 20/18 Q1006",
       "lat": -34.452,
       "lon": -57.768,
       "elev": 26,
       "name": "Colonia Intl, CO, UY",
-      "cover": "CAVOK",
-      "clouds": [],
-      "fltCat": "VFR"
+      "cover": "OVC",
+      "clouds": [
+        {
+          "cover": "SCT",
+          "base": 800
+        },
+        {
+          "cover": "OVC",
+          "base": 1300
+        }
+      ],
+      "fltCat": "MVFR"
     },
     "SUCM": {
       "icaoId": "SUCM",
-      "receiptTime": "2026-12-30T06:00:18.336Z",
-      "obsTime": 1798610400,
-      "reportTime": "2026-12-30T06:00:00.000Z",
-      "temp": 26,
-      "dewp": 25,
-      "wdir": "VRB",
-      "wspd": 2,
+      "receiptTime": "2026-12-30T14:00:19.705Z",
+      "obsTime": 1798639200,
+      "reportTime": "2026-12-30T14:00:00.000Z",
+      "temp": 21,
+      "dewp": 21,
+      "wdir": 170,
+      "wspd": 21,
       "visib": "6+",
-      "altim": 1001,
+      "altim": 1006,
       "qcField": 2,
+      "wxString": "-RA RA",
       "metarType": "METAR",
-      "rawOb": "METAR SUCM 300600Z AUTO VRB02KT 9999 OVC008/// 26/25 Q1001",
+      "rawOb": "METAR SUCM 301400Z AUTO 17021KT 9999 -RA SCT009/// BKN012/// BKN016/// 21/21 Q1006 RESHRA RERA",
       "lat": -33.9661,
       "lon": -58.3253,
       "elev": 13,
       "name": "Zagarzazú Intl, CO, UY",
-      "cover": "OVC",
+      "cover": "BKN",
       "clouds": [
         {
-          "cover": "OVC",
-          "base": 800
+          "cover": "SCT",
+          "base": 900
+        },
+        {
+          "cover": "BKN",
+          "base": 1200
+        },
+        {
+          "cover": "BKN",
+          "base": 1600
         }
       ],
-      "fltCat": "IFR"
+      "fltCat": "MVFR"
     },
     "SUAG": {
       "icaoId": "SUAG",
@@ -318,25 +338,34 @@
     },
     "SUAA": {
       "icaoId": "SUAA",
-      "receiptTime": "2026-12-29T21:59:48.225Z",
-      "obsTime": 1798581600,
-      "reportTime": "2026-12-29T22:00:00.000Z",
-      "temp": 28,
+      "receiptTime": "2026-12-30T14:56:33.628Z",
+      "obsTime": 1798642800,
+      "reportTime": "2026-12-30T15:00:00.000Z",
+      "temp": 21,
       "dewp": 21,
-      "wdir": 110,
+      "wdir": 190,
       "wspd": 8,
       "visib": "6+",
-      "altim": 1004,
+      "altim": 1005,
       "qcField": 0,
       "metarType": "METAR",
-      "rawOb": "METAR SUAA 292200Z 11008KT CAVOK 28/21 Q1004",
+      "rawOb": "METAR SUAA 301500Z 19008KT 9999 BKN007 OVC083 21/21 Q1005 RERA",
       "lat": -34.788,
       "lon": -56.263,
       "elev": 48,
       "name": "Melilla/Adami Arpt, MO, UY",
-      "cover": "CAVOK",
-      "clouds": [],
-      "fltCat": "VFR"
+      "cover": "OVC",
+      "clouds": [
+        {
+          "cover": "BKN",
+          "base": 700
+        },
+        {
+          "cover": "OVC",
+          "base": 8300
+        }
+      ],
+      "fltCat": "IFR"
     }
   }
 }
